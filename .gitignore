@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+*.log
+
+# Generated reports (the example at the repo root is tracked instead)
+reports/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
